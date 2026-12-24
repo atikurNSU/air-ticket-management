@@ -48,3 +48,7 @@ The page sends its data to `/api/state` after each change, and the server saves 
 Owner: [atikurNSU](https://github.com/atikurNSU)
 
 Airlines, flights and prices are made up. These are not real tickets. The flight list is worked out in `air.js`, not stored.
+
+## License
+
+[MIT](LICENSE)
