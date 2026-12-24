@@ -1,0 +1,14 @@
+{
+  "name": "air-ticket-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Search flights, choose seats and get a boarding pass.",
+  "author": "atikurNSU",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

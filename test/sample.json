@@ -1,0 +1,30 @@
+{
+ "q": {
+  "from": "Dhaka",
+  "to": "Cox's Bazar",
+  "date": "2026-12-31",
+  "n": 1
+ },
+ "bk": [
+  {
+   "id": "my22vjekpy6",
+   "pnr": "RB3WMK",
+   "ok": true,
+   "from": "Dhaka",
+   "to": "Cox's Bazar",
+   "date": "2026-12-31",
+   "no": "PW872",
+   "al": "Padma Airways",
+   "dep": 455,
+   "arr": 509,
+   "mins": 54,
+   "price": 4048,
+   "seats": [
+    "1A"
+   ],
+   "names": [
+    "Test"
+   ]
+  }
+ ]
+}

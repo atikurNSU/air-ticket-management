@@ -18,8 +18,7 @@ acts.buy = f => { const { from, to, date, n } = S.q; S.bk.unshift({ id: uid(), p
 acts.cancel = v => ask('Cancel this booking?', '<p>All passengers on it lose their seats.</p>', 'Cancel booking', 'void', v); acts.void = (f, v) => { S.bk.find(b => b.id == v).ok = false; done('Booking cancelled'); };
 start({
   key: 'air', name: 'SkyDesk', note: 'Airlines, flights and prices are made up. These are not real tickets.',
+  ready: () => { if (S.q.date < iso()) { S.q.date = iso(7); save(); } },   // the last search can hold a date that has passed
   seed: () => ({ q: { from: 'Dhaka', to: "Cox's Bazar", date: iso(7), n: 1 }, bk: [] }),
   tabs: { find: ['Book a flight', () => ui.f ? seats() : search()], my: ['My tickets', () => `<h1>My tickets</h1>${S.bk.map(pass).join('') || '<p class="card none">No tickets yet. Book a flight and your boarding pass appears here.</p>'}`] }
 });
-/* a search saved on an earlier visit can hold a date that has passed */
-if (S.q.date < iso()) { S.q.date = iso(7); done(); }
